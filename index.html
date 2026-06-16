@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PayControl</title>
+
+  <!-- ✅ Tailwind correto -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- ✅ CSS externo correto -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+  <!-- HEADER -->
+  <header class="bg-gradient-to-r from-teal-600 to-blue-700 text-white p-6 shadow-md">
+    <div class="max-w-md mx-auto flex justify-between items-center">
+      <h1 class="text-lg font-bold">PayControl</h1>
+      <span class="text-sm">Olá, Diego</span>
+    </div>
+
+    <div class="max-w-md mx-auto mt-4">
+      <p class="text-sm opacity-80">Saldo disponível</p>
+      <h2 class="text-3xl font-bold">R$ 5.250,00</h2>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO -->
+  <main class="max-w-md mx-auto p-4 space-y-5">
+
+    <!-- BOTÕES -->
+    <section class="flex gap-3">
+      <button class="flex-1 bg-teal-600 text-white py-3 rounded-xl font-semibold hover:bg-teal-700">
+        Enviar
+      </button>
+
+      <button class="flex-1 bg-blue-600 text-white py-3 rounded-xl font-semibold hover:bg-blue-700">
+        Receber
+      </button>
+    </section>
+
+    <!-- AÇÕES -->
+    <section class="grid grid-cols-3 gap-3">
+
+      <div class="bg-white p-4 rounded-xl shadow text-center hover:shadow-md cursor-pointer">
+        <div class="text-xl mb-1">📄</div>
+        <p class="text-sm">Extrato</p>
+      </div>
+
+      <div class="bg-white p-4 rounded-xl shadow text-center hover:shadow-md cursor-pointer">
+        <div class="text-xl mb-1">💳</div>
+        <p class="text-sm">Cartão</p>
+      </div>
+
+      <div class="bg-white p-4 rounded-xl shadow text-center hover:shadow-md cursor-pointer">
+        <div class="text-xl mb-1">⚙️</div>
+        <p class="text-sm">Configurações</p>
+      </div>
+
+    </section>
+
+    <!-- TRANSAÇÕES -->
+    <section class="bg-white p-4 rounded-xl shadow">
+      <h2 class="font-bold mb-3">Movimentações</h2>
+
+      <div class="space-y-3">
+
+        <div class="flex justify-between">
+          <span>31/05 Supermercado BH</span>      
+      <span class="text-red-500">- R$ 255,00 </span>
+        </div>
+     <span class="text-xs text-gray-400">Alimentação</span>
+    </div>
+
+    
+
+        <div class="flex justify-between">
+          <span>30/05 Apple Store</span>
+          <span class="text-red-500">- R$ 959,00 </span>
+        </div>
+     <span class="text-xs text-gray-400">Tecnologia</span>
+    </div>
+
+        <div class="flex justify-between">
+          <span>29/05 Estacionamento</span>
+          <span class="text-red-500">- R$ 25,00  </span>
+        </div>
+
+     <span class="text-xs text-gray-400">Conveniência</span>
+    </div>
+        <div class="flex justify-between">
+          <span>29/05 Pgto Salário</span>
+ <span class="text-green-600">+ R$ 6.489,00 </span>
+        </div>
+     <span class="text-xs text-gray-400">Remuneração</span>
+    </div>
+         
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
